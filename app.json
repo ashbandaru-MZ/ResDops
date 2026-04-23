@@ -10,7 +10,7 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.missionzero.ResDops"
+      "bundleIdentifier": "com.missionzero.resdops"
     },
     "android": {
       "adaptiveIcon": {
