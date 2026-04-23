@@ -39,5 +39,13 @@ yarn-error.*
 app-example
 
 # generated native folders
-/ios
 /android
+
+# 1. Ignore the native iOS folder
+/ios/*
+
+# 2. Allow the ci_scripts directory itself
+!/ios/ci_scripts/
+
+# 3. Specifically allow the script inside it
+!/ios/ci_scripts/ci_post_clone.sh
